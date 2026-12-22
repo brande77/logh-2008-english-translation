@@ -1,0 +1,11 @@
+{
+  "Name": "Online",
+  "Executable": "Original",
+  "OfficialUpdateRequired": true,
+  "SharedTranslation": true,
+  "GFWLEnablerRequired": true,
+  "GFWLEnablerStatus": "Pending revised application",
+  "XLiveLess": false,
+  "SaveEnvironment": "GFWL",
+  "RollbackEnablerRegistryChanges": false
+}

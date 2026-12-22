@@ -1,0 +1,10 @@
+{
+  "Game": "Legend of the Galactic Heroes (2008)",
+  "RequiredGameVersion": "1.0.1",
+  "Executable": "ginei.exe",
+  "OriginalExecutableSHA256": "FCC4FC39C862F84586E4E185EE485A69B0487B7C9578D0CEFDD548EDE7B3891D",
+  "ReplaceExecutable": false,
+  "SharedTranslationFiles": 47,
+  "WindowRevision": 17,
+  "WindowSHA256": "7F2020172D29AE4FED04E61C6E25D28104858447BEE164B817DAF754D2E1449B"
+}

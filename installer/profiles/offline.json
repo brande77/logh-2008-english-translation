@@ -1,0 +1,13 @@
+{
+  "Name": "Offline",
+  "Executable": "Original",
+  "OfficialUpdateRequired": true,
+  "SharedTranslation": true,
+  "GFWLEnablerRequired": false,
+  "XLiveLess": true,
+  "RuntimeFiles": [
+    "xlive.dll",
+    "xlive.ini"
+  ],
+  "SaveEnvironment": "Local PC"
+}

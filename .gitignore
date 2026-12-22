@@ -1,0 +1,26 @@
+# Proprietary game files
+*.mvx
+*.arc
+*.bbq
+ginei.exe
+
+# Binary dependencies and compiled installers
+*.exe
+*.dll
+*.msi
+*.zip
+*.7z
+
+# Local build and backup directories
+/output/
+/dist/
+/originals/
+/backups/
+/payload/shared/
+.LotGH-English-Translation/
+
+# Diagnostic and private information
+*.log
+*.dmp
+*.tmp
+.env
