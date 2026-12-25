@@ -1,0 +1,11 @@
+{
+  "Name": "Online",
+  "Executable": "Original",
+  "OfficialUpdateRequired": true,
+  "SharedTranslation": true,
+  "GFWLEnablerRequired": true,
+  "GFWLEnablerStatus": "External GFWL runtime required; no runtime installer bundled",
+  "XLiveLess": false,
+  "SaveEnvironment": "GFWL",
+  "RollbackEnablerRegistryChanges": false
+}

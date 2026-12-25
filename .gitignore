@@ -1,0 +1,17 @@
+# Build output
+compiled/
+dist/
+build/
+*.spec
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.previous-*
+*.new-*
+
+# Development checkpoints
+working/
+diagnostics/
+pre-*-backup/
