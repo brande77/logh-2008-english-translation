@@ -1,44 +1,19 @@
-# Installation Guide
+# Installation specification
 
-## Requirements
+1. Locate the existing Japanese game installation.
+2. Run the official 1.0.1 updater.
+3. Verify the updated original executable and game files.
+4. Select Online or Offline mode.
+5. Online: launch the interactive GFWL Enabler.
+6. Offline: install the XLiveLess DLL and INI.
+7. Create verified backups.
+8. Apply the 47 binary translation patches.
+9. Verify all reconstructed English files.
+10. Record installation state and rollback information.
 
-- An original Japanese game installation.
-- Official game version 1.0.1.
-- Windows.
-- Administrator permissions.
+The game executable must not be replaced.
 
-## Choose a configuration
+The installer must preserve all save data.
 
-### Online / GFWL
-
-- Uses the original Japanese executable.
-- Installs the shared English translation.
-- Does not install XLiveLess.
-- Requires a working Games for Windows - LIVE environment.
-
-The GFWL Online Fixer is supplied separately.
-
-Launch the game and sign in to a valid Xbox/Microsoft account.
-If the game requests a CD key, use Get CD-Key in the fixer and paste it.
-If a key error occurs, use Fix Key Error.
-Close the game and select New PCID.
-Relaunch the game.
-
-### Offline / XLiveLess
-
-- Uses the English-modified executable.
-- Installs the shared English translation.
-- Installs XLiveLess.
-- Uses the local PC save environment.
-
-No GFWL sign-in is required.
-
-## Installation
-
-1. Launch the unified installer as administrator.
-2. Select the desired operation.
-3. Choose Online/GFWL or Offline/XLiveLess.
-4. Locate the existing game directory.
-5. Follow the installer instructions.
-
-Keep a backup of your original game installation and save files.
+The official update and GFWL Enabler registry changes
+are outside the translation rollback scope.
