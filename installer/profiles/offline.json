@@ -1,6 +1,6 @@
 {
   "Name": "Offline",
-  "Executable": "English",
+  "Executable": "Original",
   "OfficialUpdateRequired": true,
   "SharedTranslation": true,
   "GFWLEnablerRequired": false,
@@ -10,8 +10,5 @@
     "xlive.ini"
   ],
   "SaveEnvironment": "Local PC",
-  "ExecutablePatchRequired": true,
-  "ExecutablePatchManifest": "manifests/executable-patch-manifest.json",
-  "ExecutableIntegrationStatus": "Integrated candidate - validation pending",
   "CoordinatedTransaction": true
 }

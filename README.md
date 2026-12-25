@@ -17,7 +17,7 @@ The GFWL fixer does not install the GFWL runtime itself.
 
 ### Offline / XLiveLess
 
-- Installs the English-modified executable.
+- Uses the original, unmodified Japanese executable.
 - Installs the shared English translation.
 - Installs the included XLiveLess runtime files.
 - Uses the local PC save environment.
@@ -64,3 +64,15 @@ The referenced Gist is published by Notusu and credits Heleus.
 
 See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for provenance,
 attribution and licensing information.
+
+
+## Executable policy
+
+Both Online/GFWL and Offline/XLiveLess configurations use the
+original, unmodified Japanese game executable.
+
+The installer does not patch or replace ginei.exe.
+
+The only configuration difference is the runtime environment:
+- Online: original GFWL environment.
+- Offline: XLiveLess runtime.

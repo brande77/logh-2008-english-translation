@@ -106,7 +106,6 @@ if ($Mode -notin @('Online','Offline')) {
 }
 
 $JapaneseHash = 'FCC4FC39C862F84586E4E185EE485A69B0487B7C9578D0CEFDD548EDE7B3891D'
-$EnglishHash = 'F8137EA2FDA08B9DCAFC47679D4E12C223032744115DBF7D7DD728F240371C6D'
 
 $RuntimeHashes = [ordered]@{
     'xlive.dll' = '2239E7C6D22ACE00ED44F48518CEBCD31DEAC2C6E07629DECF98A3899690EA25'
@@ -171,7 +170,6 @@ if (!(Test-Path -LiteralPath $GameExecutable -PathType Leaf)) {
 $Installer = Join-Path $PackageRoot 'installer'
 
 $ArchiveEngine = Join-Path $Installer 'TransactionEngine.ps1'
-$ExecutableEngine = Join-Path $Installer 'ExecutableEngine.ps1'
 $RuntimeEngine = Join-Path $Installer 'RuntimeEngine.ps1'
 $CompatibilityEngine = Join-Path $Installer 'CompatibilityEngine.ps1'
 $StateEngine = Join-Path $Installer 'StateEngine.ps1'
@@ -179,7 +177,6 @@ $Coordinator = Join-Path $Installer 'ControllerTransaction.ps1'
 
 foreach ($Path in @(
     $ArchiveEngine,
-    $ExecutableEngine,
     $RuntimeEngine,
     $CompatibilityEngine,
     $StateEngine,
@@ -311,7 +308,7 @@ function Assert-OfflineFinal {
 
     Assert-Hash `
         (Join-Path $GameRoot 'ginei.exe') `
-        $EnglishHash
+        $JapaneseHash
 
     foreach ($Name in $RuntimeHashes.Keys) {
         Assert-Hash `
@@ -330,7 +327,7 @@ function Assert-OfflineFinal {
     }
 
     Write-Host 'FINAL ENGLISH ARCHIVES: 47/47 PASS'
-    Write-Host 'FINAL ENGLISH EXECUTABLE: PASS'
+    Write-Host 'FINAL ORIGINAL JAPANESE EXECUTABLE: PASS'
     Write-Host 'FINAL OFFLINE RUNTIME: PASS'
     Write-Host 'FINAL MANAGED STATE: PASS'
 }
@@ -514,7 +511,6 @@ try {
         switch ($Action) {
             'Install' {
                 Invoke-Component $RuntimeEngine $Mode
-                Invoke-Component $ExecutableEngine $Mode
                 Invoke-Component $ArchiveEngine 'Install'
 
                 if ($Mode -eq 'Online') {
@@ -527,7 +523,6 @@ try {
 
             'Repair' {
                 Invoke-Component $RuntimeEngine $Mode
-                Invoke-Component $ExecutableEngine $Mode
                 Invoke-Component $ArchiveEngine 'Repair'
 
                 if ($Mode -eq 'Online') {
@@ -540,7 +535,6 @@ try {
 
             'Switch' {
                 Invoke-Component $RuntimeEngine $Mode
-                Invoke-Component $ExecutableEngine $Mode
 
                 if ($Mode -eq 'Online') {
                     Assert-OnlineFinal
@@ -557,7 +551,6 @@ try {
                     Invoke-Component $RuntimeEngine 'Restore'
                 }
 
-                Invoke-Component $ExecutableEngine 'Restore'
 
                 Assert-RestoredFinal $RuntimeRecords
             }
