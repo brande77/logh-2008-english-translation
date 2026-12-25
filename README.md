@@ -50,3 +50,17 @@ The GFWL runtime is not bundled with this release.
 ### Project
 
 Legend of the Galactic Heroes (2008) English Translation Project.
+
+## Third-party components and attribution
+
+This project uses HDiffPatch under its MIT licence.
+
+The Offline option uses community-distributed XLiveLess binaries obtained
+through PCGamingWiki. Their original author and redistribution licence
+have not been established.
+
+The separate GFWL Online Fixer is based in part on code from GitHub.
+The referenced Gist is published by Notusu and credits Heleus.
+
+See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for provenance,
+attribution and licensing information.
