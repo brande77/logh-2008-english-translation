@@ -53,9 +53,9 @@ The project includes English translations of game text and dialogue, interface e
 
 ## Third-party Components and Attribution
 
-This project uses several third-party components.
+This translation project was made possible by the use of AI tools, primarily ChatGPT.
 
-This translation project was made possible by the use of AI tools.
+This project uses several third-party components.
 
 ### HDiffPatch
 
