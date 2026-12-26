@@ -55,6 +55,8 @@ The project includes English translations of game text and dialogue, interface e
 
 This project uses several third-party components.
 
+This translation project was made possible by the use of AI tools.
+
 ### HDiffPatch
 
 HDiffPatch is used to apply the binary translation patches.
