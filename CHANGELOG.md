@@ -12,11 +12,7 @@
 
 This is a beta release.
 
-## v0.3.1-beta.5
-
-- Refined the English Change Filters interface label, reducing its size by 10%.
-- Corrected the window.mvx binary patch.
-- Preserved other interface elements.
-- Retained Online/GFWL and Offline/XLiveLess configurations.
-- Both configurations use the original, unmodified Japanese executable.
-- Beta testing continues.
+## Beta 0.3.1-beta.6
+- Includes the in-game-approved V11 Change Filters lettering refinement.
+- Preserves unrelated interface artwork and both Online/GFWL and Offline/XLiveLess profiles.
+- Rebuilds the window.mvx binary patch against the official 1.0.1 retail baseline.

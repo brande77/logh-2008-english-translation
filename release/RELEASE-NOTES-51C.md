@@ -1,24 +1,16 @@
-# Legend of the Galactic Heroes (2008) English Translation
+# Legend of the Galactic Heroes (2008) - English Translation
+## Beta Release 0.3.1-beta.6
 
-## Unified Beta 0.3.1
+This release incorporates the in-game-approved V11 refinement to the Change Filters interface lettering.
 
-### Online / GFWL
-- Uses the original, unmodified Japanese executable.
-- Installs all 47 English translation patches.
-- Retains the original GFWL environment.
-- Does not install XLiveLess.
-- Includes the separate GFWL Online Fixer.
+### Changes
+- Replaces the previous Change Filters lettering with the approved V11 version.
+- Preserves unrelated interface artwork.
+- Updates the window.mvx binary patch for the official 1.0.1 retail baseline.
+- Retains both Online/GFWL and Offline/XLiveLess installation configurations.
 
-### Offline / XLiveLess
-- Uses the same original, unmodified Japanese executable.
-- Installs all 47 English translation patches.
-- Automatically installs xlive.dll and xlive.ini.
-- Uses the local PC save environment.
-- Does not require GFWL sign-in.
+### Installation
+Download the unified installer asset from this release, run it as administrator, and select the desired configuration. Keep a backup of the original game installation and save files.
 
-Both configurations use the same game executable.
-Neither configuration applies an executable patch.
-
-Requires an original Japanese game installation updated to version 1.0.1.
-
-This is a beta release. Keep backups of original game files and save data.
+### Verification
+The window.mvx patch was reconstructed with HDiffPatch and the result was verified against the approved V11 SHA-256.
