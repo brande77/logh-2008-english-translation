@@ -20,7 +20,7 @@ The official 1.0.1 update is separate from this translation installer. Check the
 
 ## Installation
 
-1. Install the original Japanese game from your own game disc.
+1. Install the original Japanese game from your own game disc. It is recommended to use Japanese locale for this as the game may not be added to the Windows app list for uninstallation later.
 2. Install the official 1.0.1 update.
 3. Close the game and any game updater.
 4. Double-click `LotGH-English-Translation-Beta8-Setup.exe`.
