@@ -44,12 +44,17 @@ The installer does **not** distribute original game files, modify or replace `gi
 
 The translation files are overwritten in place. This installer does not provide backup or rollback. To restore the original Japanese files, reinstall the game and then reapply the official 1.0.1 update if necessary.
 
-## Separate optional compatibility utilities
+## Optional game utilities
 
-Games for Windows - LIVE (GFWL) Enabler and XLiveLess are separate, optional utilities. They are not included in the translation installer and are not required by the translation patch itself. Users who need either utility should obtain and configure it separately, following the instructions provided with that utility.
+These are separate downloads for users who need them. They are **not included in the English translation installer** and are not required to apply the translation.
 
-The translation project does not generate serial keys, change GFWL registry settings, or troubleshoot third-party online/offline configurations.
+| Utility | Download | When it is used |
+|---|---|---|
+| Official game update 1.0.1 | [Download](https://github.com/brande77/logh-2008-english-translation/releases/download/beta8/Official-Game-Update-1.0.1.exe) | Required before installing the English translation. Install this update yourself first. |
+| XLiveLess | [Download](https://github.com/brande77/logh-2008-english-translation/releases/download/beta8/XLiveLess.zip) | Optional alternative for users who want the offline/XLiveLess configuration. |
+| Games for Windows - LIVE Enabler | [Download](https://github.com/brande77/logh-2008-english-translation/releases/download/beta8/Games-for-Windows-LIVE-Enabler.exe) | Optional utility for users who want to configure or repair the original GFWL online environment. |
 
+The translation installer only patches the supported Japanese 1.0.1 game data files. It does not install these utilities, change the game executable, configure GFWL, or install XLiveLess. Follow the individual utility's instructions and decide which optional compatibility setup suits your installation. Do not install XLiveLess and the GFWL Enabler together unless their own documentation explicitly instructs you to do so.
 ## Troubleshooting
 
 ### The installer says the game version or files are unsupported
